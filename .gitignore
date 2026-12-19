@@ -1,0 +1,23 @@
+# Secrets & local config
+.env
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+Langchain-RAG/
+
+# Vector stores & downloaded ML caches
+vectorstore/
+faiss_local_index/
+.cache/
+huggingface/
+
+# Streamlit & editor noise
+.streamlit/secrets.toml
+.vscode/
+.idea/
